@@ -6,3 +6,4 @@
 
 ### 📱 기술 블로그
 - [Package로 프로젝트 모듈화하기.](https://nomatterjun.github.io/swift/2023/03/10/Swift25.html)
+- [SupplementaryView에서 구독한 Action의 중복 트리거 문제](https://nomatterjun.github.io/post/Swift%2F2023-04-12-Swift27)
